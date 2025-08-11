@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  hi, i'm <a href="assets/public_key.asc" download>bladex-dio</a>
+  hi, i'm <a href="https://github.com/bladex-dio">bladex-dio</a>
 </h1> 
 
 <p align="center">
